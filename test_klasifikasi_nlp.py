@@ -6,10 +6,6 @@ from tensorflow.keras.preprocessing.sequence import pad_sequences
 from Sastrawi.Stemmer.StemmerFactory import StemmerFactory
 from Sastrawi.StopWordRemover.StopWordRemoverFactory import StopWordRemoverFactory
 
-
-# ============================================================
-# 1. PREPROCESSING TEKS
-# ============================================================
 def preprocess_text(text):
     """Membersihkan teks dari angka, tanda baca, dan ubah jadi huruf kecil"""
     text = text.lower()
@@ -30,11 +26,7 @@ def sastrawi_cleaning(text):
     cleaned = stemmer.stem(cleaned)
 
     return cleaned
-
-
-# ============================================================
-# 2. FUNGSI UTAMA PREDIKSI
-# ============================================================
+    
 def predict_new_abstract():
     """Memuat model dan melakukan prediksi terhadap input abstrak baru"""
     print("=" * 60)

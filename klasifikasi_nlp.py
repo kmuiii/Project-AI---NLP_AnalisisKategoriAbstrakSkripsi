@@ -26,7 +26,7 @@ def load_dataset(filepath='dataset_skripsi.csv'):
     print("MEMUAT DATASET")
     print("=" * 60)
     
-    df = pd.read_csv(filepath)
+    df = pd.read_csv(filepath, sep=';')
     print(f"\nTotal data: {len(df)}")
     print(f"\nKolom dataset: {df.columns.tolist()}")
     
