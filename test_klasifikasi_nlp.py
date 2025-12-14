@@ -5,6 +5,7 @@ from tensorflow.keras.models import load_model
 from tensorflow.keras.preprocessing.sequence import pad_sequences
 from Sastrawi.Stemmer.StemmerFactory import StemmerFactory
 from Sastrawi.StopWordRemover.StopWordRemoverFactory import StopWordRemoverFactory
+from statistics import median
 
 def preprocess_text(text):
     """Membersihkan teks dari angka, tanda baca, dan ubah jadi huruf kecil"""
