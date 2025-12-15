@@ -195,7 +195,7 @@ def split_data(X, y, test_size=0.2, random_state=42):
 
 
 # BUILD MODEL
-def build_model(vocab_size=5000, embedding_dim=EMBEDDING_DIM, max_len=200, num_classes=6, label_smoothing=0.1):
+def build_model(vocab_size=5000, embedding_dim=256, max_len=200, num_classes=6, label_smoothing=0.1):
     print("\n" + "=" * 60)
     print("MEMBANGUN MODEL")
     print("=" * 60)
@@ -348,7 +348,7 @@ def main():
     MAX_WORDS = 5000
     MAX_LEN = 200
     EMBEDDING_DIM = 256
-    EPOCHS = 10
+    EPOCHS = 25
     BATCH_SIZE = 32
     MIN_SAMPLES = 10 
     
